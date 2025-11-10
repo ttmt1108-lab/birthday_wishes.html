@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Mừng Sinh Nhật</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f8e8f7;
+            color: #6a4f4b;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #f39c42;
+            text-align: center;
+            animation: bounce 2s infinite;
+        }
+
+        p {
+            font-size: 1.5em;
+            text-align: center;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        .heart {
+            font-size: 3em;
+            color: red;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .note {
+            font-size: 1.2em;
+            margin-top: 20px;
+            color: #9b59b6;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes heartbeat {
+            0% {
+                transform: scale(1);
+            }
+            25% {
+                transform: scale(1.1);
+            }
+            50% {
+                transform: scale(1);
+            }
+            75% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Chúc Mừng Sinh Nhật! 🎉</h1>
+        <p>Chúc em một ngày sinh nhật thật ngọt ngào, tràn đầy hạnh phúc và tiếng cười. Mỗi ngày bên em là một món quà quý giá mà anh không thể nào quên. Mong rằng tình yêu của chúng ta sẽ luôn mãi mãi bền vững như những gì anh dành cho em!</p>
+        <p class="heart">❤️</p>
+        <p class="note">Anh yêu em rất nhiều và chúc em có một năm mới tuyệt vời, tràn ngập những điều tốt đẹp nhất!</p>
+        <p><strong>Chúc em sinh nhật vui vẻ và hạnh phúc nhất trên đời! 🌸</strong></p>
+
+        <!-- Link to add images or other content later -->
+        <p class="note">*(Thêm ảnh hoặc chỉnh sửa nội dung tại đây!)</p>
+
+        <!-- Music -->
+        <audio autoplay loop>
+            <source src="YOUR_MUSIC_FILE_URL_HERE.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+</body>
+</html>
